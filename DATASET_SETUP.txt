@@ -1,0 +1,16 @@
+REQUIRED DATASET
+----------------
+Download the real Sample Superstore CSV from:
+https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
+Extract and rename the CSV to:
+Sample - Superstore.csv
+
+Place it in this folder:
+data/Sample - Superstore.csv
+
+The app expects at minimum these columns:
+Order Date, Sales, Profit, Quantity, Region, Category
+
+Optional columns improve the dashboard:
+Order ID, Customer ID, Segment, Sub-Category, Discount, Ship Mode, Product Name
