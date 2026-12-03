@@ -1,7 +1,7 @@
 # Executive BI Dashboard — Superstore
 
 An executive-style interactive Business Intelligence dashboard built with **Python, Streamlit, Pandas and Plotly**.
-
+live URL: https://executive-bi-dashboard-bkwedx5dw7srmbjgqf4xcj.streamlit.app/
 ## Features
 
 - Clean and cached CSV loading (`@st.cache_data`).
